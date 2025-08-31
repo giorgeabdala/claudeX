@@ -1,0 +1,203 @@
+# Claude Prompts Framework - Git Ignore File
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+/tmp/
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Backup directories and files
+backups/
+backup-*/
+*.backup
+*.bak
+*.orig
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vim/
+.nvim/
+
+# Configuration files with sensitive data
+config.local.*
+settings.local.*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Test output and coverage
+coverage/
+*.cover
+*.coverage
+.nyc_output
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.testmondata
+
+# Cache directories
+.cache/
+*.cache
+node_modules/
+.npm
+.yarn/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Installation temporary files
+install-*.log
+update-*.log
+setup-*.log
+/temp_install/
+/install_backup/
+
+# User-specific configuration backups
+user-config-backup-*/
+.claude-backup-*/
+
+# Auto-generated files during installation
+COMMANDS.generated.md
+CLAUDE.generated.md
+settings.generated.json
+
+# System files
+.fseventsd
+.apdisk
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+vendor/
+deps/
+
+# Archive files (unless specifically needed)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Local development files
+local/
+dev/
+development/
+testing/
+
+# IDE and editor backup files
+*~
+.#*
+\#*\#
+.*.sw[a-z]
+*.un~
+Session.vim
+.netrwhist
+
+# Compilation and build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Package manager files (if not needed for distribution)
+package-lock.json
+yarn.lock
+Pipfile.lock
+poetry.lock
+
+# Database files (if any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentation build artifacts
+docs/build/
+docs/_build/
+site/
+
+# Local configuration overrides
+local.conf
+local.config
+.local
+
+# Temporary scripts and test files
+test_*.sh
+temp_*.sh
+debug_*.sh
+
+# User data directories (varies by user)
+data/
+user_data/
+
+# SSL certificates and keys (security)
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Sensitive information files
+secrets.txt
+passwords.txt
+tokens.txt
+api_keys.txt
+
+# Large files that shouldn't be in git
+*.iso
+*.dmg
+*.img
+
+# macOS specific
+.AppleDouble
+.LSOverride
+Icon
+
+# Linux specific
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Windows specific
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
